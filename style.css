@@ -4,6 +4,9 @@
     font-family: poppins;
     box-sizing: border-box;
     scroll-behavior: smooth;
+    zoom: 80%; /* Khusus Chrome/Edge/Browser modern */
+    -moz-transform: scale(0.8); /* Khusus Firefox */
+    -moz-transform-origin: 0 0;
 }
 
 .hamburger-btn {
