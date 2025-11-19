@@ -1,0 +1,986 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: poppins;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+.hamburger-btn {
+    display: none; 
+}
+
+nav#mobile-menu {
+    display: block !important; 
+
+}
+
+/*HEADER*/
+header {
+    align-items: center;
+    display: flex;
+    padding: 15px 80px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    position: fixed;
+    width: 100%;
+    justify-content: space-between;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background-color: black;
+}
+
+.logo {
+    width: 170px;
+}
+
+nav ul {
+    display: flex;
+    gap: 60px;
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.header {
+    position: relative;
+    font-size: 15px;
+    font-weight: 500;
+    color: white;
+}
+
+.header::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -1.5px;
+    width: 0;
+    height: 1.5px;
+    background-color: #DABA11;
+    transition: width 0.4s ease;
+}
+
+.header:hover {
+    font-weight: 500;
+}
+
+.header:hover::after {
+    width: 100%;
+    color: #DABA11;
+}
+
+section {
+    margin: 150px 150px;
+    color: black;
+    align-items: center;
+    justify-content: space-between;
+    scroll-margin-top: 150px;
+}
+
+/*BERANDA*/
+.e-book {
+    width: 500px;
+}
+
+.stop {
+    font-size: 50px;
+    font-weight: 700;
+    background-color: black;
+    background-size: 300% 300%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradientMove 20s ease infinite;
+}
+
+.pelajari {
+    font-size: 25px;
+}
+
+#Beranda {
+    gap: 100px;
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.1);
+    margin: 0;
+    padding: 150px;
+}
+
+.dapatkan {
+    font-size: 25px;
+    margin-top: 31px;
+}
+
+.investing {
+    font-size: 20px;
+}
+
+.download {
+    background-color: #DABA11;
+    padding: 12px;
+    font-weight: 700;
+    font-size: 18px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 10px;
+    width: 370px;
+    text-align: center;
+    box-shadow: 3px 3px 5px 0px rgb(0 0 0 / 0.3);
+}
+
+.download:hover {
+    background-color: #edcd30;
+}
+
+a {
+    color: black;
+}
+
+/*MASALAH*/
+.apakah {
+    text-align: center;
+    font-size: 30px;
+}
+
+.button {
+    display: grid; 
+    /* Buat 2 kolom dengan lebar yang sama (1fr 1fr) */
+    grid-template-columns: 1fr 1fr; 
+    /* Beri jarak 20px antar kolom dan antar baris */
+    gap: 25px; 
+    margin-top: 50px;
+}
+
+.button2 {
+    background-color: white;
+    box-shadow: 0px 0px 5px 0 rgba(0, 0, 0, 0.3);
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 18px;
+    text-align: center;
+}
+
+/*SOLUSI DAN KEUNGGULAN*/
+#SolusidanKeunggulan {
+    text-align: center;
+}
+
+.solusi {
+    font-size: 30px;
+}
+
+.investasi {
+    font-size: 25px;
+}
+
+.solusi1 {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.solusi2 {
+    padding: 10px;
+    box-shadow: 3px 3px 5px 0px rgb(0 0 0 / 0.3);
+    background-color: #DABA11;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: 700;
+    width: 210px;
+}
+
+.keunggulan {
+    margin-top: 70px;
+    font-size: 30px;
+}
+
+.atur-card {
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.card {
+    width: 310px;
+    box-shadow: 0px 0px 5px 0px rgb(0 0 0 / 0.3);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.icon-keunggulan {
+    width: 50px;
+    margin-bottom: 15px;
+}
+
+.judulnya {
+    margin-bottom: 5px;
+    font-size: 19px;
+}
+
+.penjelasannya {
+    font-size: 15px;
+}
+
+/*KATA MEREKA*/
+.img-katamereka {
+    width: 70px;
+    border-radius: 100%;
+}
+
+.card-KM {
+    width: 310px;
+    box-shadow: 0px 0px 5px 0px rgb(0 0 0 / 0.3);
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.atur-card-KM {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    gap: 30px;
+}
+
+#Katamereka {
+    text-align: center;
+}
+
+.teks-katamereka {
+    font-size: 15px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.mereka {
+    font-size: 30px;
+}
+
+.penutur {
+    background-color: #DABA11;
+}
+
+/*FORMULIR*/
+#Formulir {
+    display: flex;
+    gap: 50px;
+}
+
+.amankan {
+    font-size: 30px;
+}
+
+form {
+    box-shadow: 0px 0px 5px 0px rgb(0 0 0 / 0.3);
+    border-radius: 15px;
+    padding: 20px;
+    width: 900px;
+    
+}
+
+/* Styling untuk Input Field */
+input[type="text"],
+input[type="email"],
+input[type="tel"] {
+    width: 100%; /* Membuat garis mengisi lebar penuh */
+    padding: 8px 0; /* Memberi ruang di atas dan bawah garis */
+    border: none; /* Menghilangkan border default di sekeliling kotak */
+    border-bottom: 1.5px solid #000000; /* Membuat hanya garis bawah tebal */
+    font-size: 15px; /* Ukuran teks di dalam garis */
+    color: #333; /* Warna teks saat diketik */
+    
+    /* Menghilangkan background dan outline default */
+    background: transparent;
+    outline: none;
+}
+
+.form-group label {
+    display: block; /* Memastikan label berada di baris terpisah */
+    font-size: 18px; /* Ukuran teks 'nama' */
+    font-weight: 700;
+    color: #333;
+    text-transform: capitalize;
+}
+
+.form-group {
+    margin-bottom: 30px;
+}
+
+.submit {
+    background-color: #DABA11;
+    border: none;
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 20px;
+    font-weight: 900;
+    border-radius: 10px;
+
+}
+
+.submit:hover {
+    background-color: #edcd30;
+}
+
+.dengan {
+    font-size: 12px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.book {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.imginvestasi {
+    width: 300px;
+}
+
+/*FOOTER*/
+footer {
+    background-color: #000000;
+    color: white;
+    padding: 50px 80px;
+}
+
+.jarak-icon-footer {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.icon-footer {
+    width: 20px;
+}
+
+.paragraf-footer {
+    margin-left: 40px;
+    margin-top: 5px;
+    font-size: 15px;
+}
+
+.teks-footer {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.atur-jarak {
+    margin-bottom: 25px;
+}
+
+.icon-footer-email {
+    width: 20px;
+    height: 15px;
+}
+
+.atur-isi-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 8%;
+}
+
+.paragraf-footer2 {
+    font-size: 15px;
+    margin-top: 5px;
+}
+
+.icon-footer2 {
+    width: 15px;
+
+}
+
+.padding-icon-footer2 {
+    justify-content: center;
+    display: flex; 
+}
+
+.icon-medsos {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.kebijakan-syarat {
+    color: rgb(135, 135, 249);
+    font-size: 12px;   
+}
+
+.jarak-kebijakan-syarat {
+    margin-top: 10px;
+}
+
+.gapnya {
+    margin-right: 15px;
+}
+
+.footer-separator {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.2); /* Membuat garis putih tipis dengan sedikit transparansi */
+    width: auto;
+    margin: 20px 0;
+}
+
+.copy {
+    text-align: center;
+    font-size: 15px;
+}
+
+
+/* ================================================= */
+/* 1. MEDIA QUERY UNTUK TABLET (Max-width: 1024px) */
+/* ================================================= */
+@media (max-width: 1024px) {
+    header nav {
+        display: none; 
+    }
+    
+    .hamburger-btn {
+        width: 28px;
+        cursor: pointer; 
+        position: relative;
+        z-index: 1000; 
+        background-color: black;
+        border: none;
+        display: block !important;
+
+    }
+
+    /* 3. Atur layout header */
+    header {
+        padding: 15px 30px; /* Kurangi padding header */
+    }
+
+    /* Navigasi Menu di Mobile */
+    nav#mobile-menu {
+        position: fixed; 
+        pointer-events: none;
+        display: none !important;
+        top: 65px;
+        right: 0;
+        left: auto; 
+        
+        width: 100%; /* Menu hanya ambil 60% lebar layar */
+        height: auto; /* TIDAK LAGI 100vh, tingginya sesuai konten */
+        max-height: 80vh; /* Batasi maksimal 80% tinggi viewport */
+        overflow-y: auto; /* Aktifkan scroll jika menu terlalu panjang */
+        
+        background-color: black; /* Tetapkan warna latar belakang */
+        z-index: 9999;
+        display: none; /* Sembunyikan menu secara default */
+        padding: 20px 20px;
+    }
+
+    /* Styling List Menu agar teks rapi */
+    #mobile-menu ul {
+        flex-direction: column; 
+        align-items: flex-start; /* Sejajarkan teks ke kiri */
+        padding: 10px 10px;
+        margin: 0;
+        gap: 40px;
+    }
+
+    nav#mobile-menu.is-open { /* Tambahkan class .is-open di JS Anda */
+        display: flex !important;
+        pointer-events: auto; /* Mengaktifkan area klik HANYA saat menu terbuka */
+    }
+
+    section {
+        margin: 150px 30px;
+    }
+
+    /*BERANDA*/
+    .e-book {
+        width: 290px;
+    }
+
+    .stop {
+        font-size: 28px;
+    }
+
+    .pelajari {
+        font-size: 18px;
+    }
+
+    #Beranda {
+        gap: 50px;
+        padding: 150px 30px;
+    }
+
+    .dapatkan {
+        font-size: 18px;
+    }
+
+    .investing {
+        font-size: 15px;
+    }
+
+    .download {
+        font-size: 15px;
+        width: 310px;
+        padding: 8px 0;
+    }
+
+    /*MASALAH*/
+    .apakah {
+        font-size: 20px;
+    }
+
+    .button {
+        gap: 15px; 
+        margin-top: 30px;
+    }
+
+    .button2 {
+        font-size: 12px;
+    }
+
+    /*SOLUSI DAN KEUNGGULAN*/
+    .solusi {
+        font-size: 20px;
+    }
+
+    .solusi1 {
+        gap: 20px;
+    }
+
+    .solusi2 {
+        font-size: 15px;
+        width: 180px;
+    }
+
+    .keunggulan {
+        margin-top: 50px;
+        font-size: 20px;
+    }
+
+    .atur-card {
+        gap: 18px;
+    }
+
+    .icon-keunggulan {
+        width: 30px;
+        margin-bottom: 5px;
+    }
+
+    .judulnya {
+        margin-bottom: 3px;
+        font-size: 13px;
+    }
+
+    .penjelasannya {
+        font-size: 12px;
+    }
+
+    /*KATA MEREKA*/
+    .img-katamereka {
+        width: 50px;
+    }
+
+    .card-KM {
+        width: 100%;
+        box-shadow: 0px 0px 5px 0px rgb(0 0 0 / 0.3);
+        padding: 15px;
+        border-radius: 15px;
+    }
+
+    .atur-card-KM {
+        gap: 25px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        justify-items: center;
+        max-width: 700px;
+        margin: 30px auto;
+    }
+
+    .teks-katamereka {
+        font-size: 12px;
+        margin-top: 8px;
+    }
+
+    .mereka {
+        font-size: 20px;
+    }
+
+    .penutur {
+        font-size: 12px;
+    }
+
+    /*FORMULIR*/
+    #Formulir {
+        display: flex;
+        gap: 100px;
+    }
+
+    .amankan {
+        font-size: 15px;
+    }
+
+    form {
+        box-shadow: 0px 0px 5px 0px rgb(0 0 0 / 0.3);
+        border-radius: 15px;
+        padding: 20px;
+        width: 800px;
+        
+    }
+
+    /* Styling untuk Input Field */
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"] {
+        font-size: 12px; 
+    }
+
+    .form-group label {
+        font-size: 15px; 
+    }
+
+    .form-group {
+        margin-bottom: 30px;
+    }
+
+    .submit {
+        font-size: 15px;
+    }
+
+    .submit:hover {
+        background-color: #edcd30;
+    }
+
+    .dengan {
+        font-size: 10px;
+    }
+
+    .imginvestasi {
+        width: 210px;
+    }
+
+    /*FOOTER*/
+    footer {
+        padding: 40px 30px;
+    }
+
+    .jarak-icon-footer {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .icon-footer {
+        width: 15px;
+    }
+
+    .paragraf-footer {
+        font-size: 12px;
+        margin-left: 33px;
+    }
+
+    .teks-footer {
+        font-size: 13px;
+    }
+
+    .atur-jarak {
+        margin-bottom: 20px;
+    }
+
+    .icon-footer-email {
+        width: 13px;
+        height: 8px;
+    }
+
+    .atur-isi-footer {
+        display: flex;
+        gap: 70px;
+    }
+
+    .paragraf-footer2 {
+        font-size: 12px;
+        margin-top: 5px;
+    }
+
+    .icon-footer2 {
+        width: 12px;
+    }
+
+    .icon-medsos {
+        display: flex;
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+    .kebijakan-syarat {
+        color: rgb(135, 135, 249);
+        font-size: 11px;   
+    }
+
+    .jarak-kebijakan-syarat {
+        margin-top: 10px;
+    }
+
+    .copy {
+        font-size: 12px;
+    }
+
+    .logo {
+        width: 130px;
+    }
+}
+
+@media (max-width: 768px) {
+    .logo {
+        width: 50px;
+    }
+
+    .hamburger-btn {
+        width: 25px;
+    }
+
+    /* 3. Atur layout header */
+    header {
+        padding: 15px 20px; /* Kurangi padding header */
+    }
+
+    /* Styling List Menu agar teks rapi */
+    #mobile-menu ul {
+        padding: 8px 8px;
+        gap: 20px;
+    }
+
+    section {
+        margin: 100px 20px;
+    }
+
+    /*BERANDA*/
+
+    .atur-beranda{
+        text-align: center;
+        justify-items: center;
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .e-book {
+        width: 190px;
+    }
+
+    .stop {
+        font-size: 25px;
+    }
+
+    .pelajari {
+        font-size: 17px;
+    }
+
+    #Beranda {
+        flex-direction: column-reverse;
+        padding: 100px 20px;
+    }
+
+    .dapatkan {
+        font-size: 17px;
+        margin-top: 15px;
+    }
+
+    .investing {
+        font-size: 15px;
+    }
+
+    .download {
+        font-size: 15px;
+        width: 310px;
+        padding: 8px 0;
+    }
+
+    /*MASALAH*/
+    .apakah {
+        font-size: 17px;
+    }
+
+    .button {
+        gap: 15px; 
+        margin-top: 30px;
+    }
+
+    .button2 {
+        font-size: 10px;
+    }
+
+    /*SOLUSI DAN KEUNGGULAN*/
+    .solusi {
+        font-size: 17px;
+    }
+
+    .solusi1 {
+        gap: 10px;
+    }
+
+    .solusi2 {
+        font-size: 10px;
+        width: 180px;
+        border-radius: 5px;
+    }
+
+    .keunggulan {
+        margin-top: 50px;
+        font-size: 17px;
+    }
+
+    .atur-card {
+        gap: 18px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .icon-keunggulan {
+        width: 30px;
+        margin-bottom: 5px;
+    }
+
+    .judulnya {
+        margin-bottom: 3px;
+        font-size: 13px;
+    }
+
+    .penjelasannya {
+        font-size: 12px;
+    }
+
+    .card {
+        border-radius: 10px;
+    }
+
+    /*KATA MEREKA*/
+    .img-katamereka {
+        width: 50px;
+    }
+
+    .card-KM {
+        width: 310px;
+        box-shadow: 0px 0px 5px 0px rgb(0 0 0 / 0.3);
+        padding: 15px;
+        border-radius: 10px;
+    }
+
+    .atur-card-KM {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .teks-katamereka {
+        font-size: 12px;
+        margin-top: 8px;
+    }
+
+    .mereka {
+        font-size: 17px;
+    }
+
+    .penutur {
+        font-size: 12px;
+    }
+
+    /*FORMULIR*/
+    #Formulir {
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    form {
+        border-radius: 8px;
+        padding: 20px;
+        width: 100%;
+    }
+
+    /* Styling untuk Input Field */
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"] {
+        font-size: 11px; 
+    }
+
+    .form-group label {
+        font-size: 13px; 
+    }
+
+    .form-group {
+        margin-bottom: 25px;
+    }
+
+    .submit {
+        font-size: 13px;
+    }
+
+    .dengan {
+        font-size: 11px;
+    }
+
+    .imginvestasi {
+        width: 210px;
+    }
+
+    /*FOOTER*/
+    footer {
+        padding: 40px 30px;
+    }
+
+    .jarak-icon-footer {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .icon-footer {
+        width: 15px;
+    }
+
+    .paragraf-footer {
+        font-size: 12px;
+        margin-left: 33px;
+    }
+
+    .teks-footer {
+        font-size: 13px;
+    }
+
+    .atur-jarak {
+        margin-bottom: 15px;
+    }
+
+    .icon-footer-email {
+        width: 13px;
+        height: 8px;
+    }
+
+    .atur-isi-footer {
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .copy {
+        font-size: 10px;
+    }
+
+    .logo {
+        width: 110px;
+    }
+}
+
+/* Definisikan Status Awal Tersembunyi */
+.reveal-item {
+    opacity: 0;
+    transform: translateY(30px); 
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out; 
+}
+
+.reveal-item.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
